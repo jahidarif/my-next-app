@@ -1,0 +1,239 @@
+/* Home.module.css - scoped to Home page */
+
+.full-screen-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+} 
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+} 
+
+.overlay-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  z-index: 1;
+} 
+
+.header-text-section {
+  text-align: center;
+  margin-top: 40px;
+  color: #ffffff;
+}
+
+.header-text-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.header-text-section h2 {
+  font-size: 24px;
+  font-weight: normal;
+} 
+
+.card-slider-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.slider-viewport {
+  width: 920px;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slider-card {
+  min-width: 220px;
+  height: 200px;
+  margin: 0 5px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.split {
+  display: flex;
+  width: 100%;      
+  min-height: 100vh;
+}
+
+.municipality-section {
+  background: #fff;
+  color: #1a1a1a;
+  padding: 50px 150px;
+  text-align: left;          
+  flex: 1;                  
+  height: 100%;             
+  align-items: start;        
+  justify-content: flex-start; 
+  box-sizing: border-box;
+  position: relative;
+}
+
+.Graph-Creation {
+   padding: 50px;
+   width: 600px;
+}
+
+.Content-Wrapper {
+  background:  #f2f2f2;
+  padding:0px 0px 20px 0px;
+}
+
+.graphsection {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;       
+  height: 300px;               
+  padding: 0 50px;
+  gap: 30px;
+  position: relative;
+  background: #f2f2f2;
+}
+
+.bar-container {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;    
+  justify-content: flex-end; 
+  width: 50px;
+  height: 100%;
+}
+
+.bar-label {
+  margin-bottom: 5px; 
+}
+
+.bar {
+  width: 50px;
+  background: brown;
+  height: auto; 
+}
+
+.belowsection {
+  position: relative;
+  padding: 0px 50px 0px 50px;
+}
+
+.line {
+  height: 2px;     
+  width: 400px;    
+  background: black;
+}
+
+.Text {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;      
+  height: 100px;              
+  padding: 0 50px;
+  gap: 30px;
+  background: #f2f2f2;
+}
+
+.txt {
+  position: relative;
+  display: flex;
+  flex-direction: column;  
+  align-items: center;   
+  justify-content: flex-start; 
+  width: 50px;
+  height: 100%;
+}
+
+.Map {
+  background: #fff;
+  color: #1a1a1a;
+  padding: 50px;
+  text-align: left;          
+  flex: 1;                  
+  height: 100%;             
+  align-items: start;       
+  justify-content: flex-start; 
+  box-sizing: border-box;
+  position: relative;
+}
+
+.My-desh-Image {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive */
+@media (max-width:700px) {
+  .slider-viewport {
+    width: 230px;
+    overflow: hidden;
+  }
+  .split {
+    padding: 40px;
+  }
+  .municipality-section {
+    padding: 0px;
+  }
+  .Graph-Creation {
+    padding: 0px;
+    width: 350px;
+  }
+  .Content-Wrapper {
+    padding: 0 0 2px 0;
+  }
+  .graphsection {
+    padding: 0;
+  }
+  .bar-container {
+    width: 30px;
+  }
+  .bar-label {
+    margin-bottom: 2px;
+  }
+  .bar {
+    width: 20px;
+  }
+  .belowsection {
+    padding: 0;
+  }
+  .line {
+    width: 350px;
+  }
+  .Text {
+    padding: 0 5px;
+  }
+  .txt {
+    width: 30px;
+  }
+  .Map {
+    display: none;
+  }
+}
